@@ -641,4 +641,10 @@ export const dadJokes: string[] = [
 	"how do you fix a broken pizza? with tomato paste.",
 	"what's red and bad for your teeth? a brick.",
 	"i heard there was a new store called moderation. they have everything there",
+	"a beekeeper was indicted after he confessed to years of stealing at work. they charged him with embeezlement",
+	"i used to work for a soft drink can crusher. it was soda pressing.",
+	"why did the chicken get a penalty? for fowl play.",
+	"when dad drops a pea off of his plate ‘oh dear i’ve pee’d on the table!",
+	"my cat was just sick on the carpet, i don’t think it’s feline well.",
+	"why did the burglar hang his mugshot on the wall? to prove that he was framed!",
 ];
