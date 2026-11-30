@@ -647,4 +647,12 @@ export const dadJokes: string[] = [
 	"when dad drops a pea off of his plate ‘oh dear i’ve pee’d on the table!",
 	"my cat was just sick on the carpet, i don’t think it’s feline well.",
 	"why did the burglar hang his mugshot on the wall? to prove that he was framed!",
+	"why did the clown have neck pain? - because he slept funny",
+	"what did the digital clock say to the grandfather clock? look, no hands!",
+	'a weasel walks into a bar. the bartender says, "wow, i\'ve never served a weasel before. what can i get for you?" "pop," goes the weasel.',
+	"how was the snow globe feeling after the storm? a little shaken.",
+	"did you hear the one about the guy with the broken hearing aid? neither did he.",
+	"did you hear about the campsite that got visited by bigfoot? it got in tents.",
+	"i saw a documentary on tv last night about how they put ships together. it was rivetting.",
+	"what did the red light say to the green light? don't look at me i'm changing!",
 ];
