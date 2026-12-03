@@ -655,4 +655,12 @@ export const dadJokes: string[] = [
 	"did you hear about the campsite that got visited by bigfoot? it got in tents.",
 	"i saw a documentary on tv last night about how they put ships together. it was rivetting.",
 	"what did the red light say to the green light? don't look at me i'm changing!",
+	"what did the traffic light say to the car as it passed? \"don't look i'm changing!\"",
+	"my son is studying to be a surgeon, i just hope he makes the cut.",
+	"why did the man run around his bed? because he was trying to catch up on his sleep!",
+	"what did one wall say to the other wall? i'll meet you at the corner!",
+	"sometimes i tuck my knees into my chest and lean forward. that’s just how i roll.",
+	"i once lost a banana at court but then i appealed.",
+	"conjunctivitis.com – now that’s a site for sore eyes.",
+	"how many south americans does it take to change a lightbulb? a brazilian",
 ];
