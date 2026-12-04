@@ -663,4 +663,10 @@ export const dadJokes: string[] = [
 	"i once lost a banana at court but then i appealed.",
 	"conjunctivitis.com – now that’s a site for sore eyes.",
 	"how many south americans does it take to change a lightbulb? a brazilian",
+	"i don't trust stairs. they're always up to something.",
+	"what do you call two guys hanging out by your window? kurt & rod.",
+	"why was the robot angry? because someone kept pressing his buttons!",
+	"which is the fastest growing city in the world? dublin'",
+	"a police officer caught two kids playing with a firework and a car battery. he charged one and let the other one off.",
+	"what do you call a snake who builds houses? a boa constructor!",
 ];
