@@ -669,4 +669,12 @@ export const dadJokes: string[] = [
 	"which is the fastest growing city in the world? dublin'",
 	"a police officer caught two kids playing with a firework and a car battery. he charged one and let the other one off.",
 	"what do you call a snake who builds houses? a boa constructor!",
+	"new atoms frequently lose electrons when they fail to keep an ion them.",
+	"did you hear the one about the giant pickle? he was kind of a big dill.",
+	"breaking news! energizer bunny arrested – charged with battery.",
+	"how many bones are in the human hand? a handful of them.",
+	"a red and a blue ship have just collided in the caribbean. apparently the survivors are marooned.",
+	"i've just written a song about a tortilla. well, it is more of a rap really.",
+	"can february march? no, but april may.",
+	"so a duck walks into a pharmacy and says “give me some chap-stick… and put it on my bill”",
 ];
