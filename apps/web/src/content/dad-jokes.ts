@@ -677,4 +677,10 @@ export const dadJokes: string[] = [
 	"i've just written a song about a tortilla. well, it is more of a rap really.",
 	"can february march? no, but april may.",
 	"so a duck walks into a pharmacy and says “give me some chap-stick… and put it on my bill”",
+	"what did the ocean say to the beach? thanks for all the sediment.",
+	"what did the left eye say to the right eye? between us, something smells!",
+	"what do you call a fly without wings? a walk.",
+	"why did the melons plan a big wedding? because they cantaloupe!",
+	'yesterday i confused the words "jacuzzi" and "yakuza". now i\'m in hot water with the japanese mafia.',
+	"what is the least spoken language in the world? sign language",
 ];
