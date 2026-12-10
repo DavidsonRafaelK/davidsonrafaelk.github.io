@@ -683,4 +683,10 @@ export const dadJokes: string[] = [
 	"why did the melons plan a big wedding? because they cantaloupe!",
 	'yesterday i confused the words "jacuzzi" and "yakuza". now i\'m in hot water with the japanese mafia.',
 	"what is the least spoken language in the world? sign language",
+	"what’s forest gump’s facebook password? 1forest1",
+	"what kind of tree fits in your hand? a palm tree!",
+	"whenever the cashier at the grocery store asks my dad if he would like the milk in a bag he replies, ‘no, just leave it in the carton!’",
+	"i used to be addicted to the hokey pokey, but i turned myself around.",
+	"how many tickles does it take to tickle an octopus? ten-tickles!",
+	"me: if humans lose the ability to hear high frequency volumes as they get older, can my 4 week old son hear a dog whistle? doctor: no, humans can never hear that high of a frequency no matter what age they are. me: trick question... dogs can't whistle.",
 ];
