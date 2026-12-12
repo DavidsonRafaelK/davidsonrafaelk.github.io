@@ -689,4 +689,9 @@ export const dadJokes: string[] = [
 	"i used to be addicted to the hokey pokey, but i turned myself around.",
 	"how many tickles does it take to tickle an octopus? ten-tickles!",
 	"me: if humans lose the ability to hear high frequency volumes as they get older, can my 4 week old son hear a dog whistle? doctor: no, humans can never hear that high of a frequency no matter what age they are. me: trick question... dogs can't whistle.",
+	"it doesn't matter how much you push the envelope. it will still be stationary.",
+	"what did the shy pebble wish for? that she was a little boulder.",
+	"why did the belt go to prison? he held up a pair of pants!",
+	"wife told me to take the spider out instead of killing it... we had some drinks, cool guy, wants to be a web developer.",
+	"what cheese can never be yours? nacho cheese.",
 ];
