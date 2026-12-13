@@ -694,4 +694,9 @@ export const dadJokes: string[] = [
 	"why did the belt go to prison? he held up a pair of pants!",
 	"wife told me to take the spider out instead of killing it... we had some drinks, cool guy, wants to be a web developer.",
 	"what cheese can never be yours? nacho cheese.",
+	"how are false teeth like stars? they come out at night!",
+	"what time did the man go to the dentist? tooth hurt-y.",
+	"i went to the zoo yesterday and saw a baguette in a cage. it was bread in captivity.",
+	"did you hear about the cheese factory that exploded in france? there was nothing left but de brie.",
+	"how does a penguin build it’s house? igloos it together.",
 ];
