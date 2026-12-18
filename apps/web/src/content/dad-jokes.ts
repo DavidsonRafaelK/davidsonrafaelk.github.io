@@ -699,4 +699,8 @@ export const dadJokes: string[] = [
 	"i went to the zoo yesterday and saw a baguette in a cage. it was bread in captivity.",
 	"did you hear about the cheese factory that exploded in france? there was nothing left but de brie.",
 	"how does a penguin build it’s house? igloos it together.",
+	"what do you call your friend who stands in a hole? phil.",
+	"a doll was recently found dead in a rice paddy. it's the only known instance of a nick nack paddy wack.",
+	"how do you tell the difference between a crocodile and an alligator? you will see one later and one in a while.",
+	"what do you call a fake noodle? an impasta.",
 ];
