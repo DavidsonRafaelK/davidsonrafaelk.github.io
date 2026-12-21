@@ -703,4 +703,12 @@ export const dadJokes: string[] = [
 	"a doll was recently found dead in a rice paddy. it's the only known instance of a nick nack paddy wack.",
 	"how do you tell the difference between a crocodile and an alligator? you will see one later and one in a while.",
 	"what do you call a fake noodle? an impasta.",
+	"how do you know if there’s an elephant under your bed? your head hits the ceiling!",
+	"how do you teach a kid to climb stairs? there is a step by step guide.",
+	"where do owls go to buy their baby clothes? the owlet malls.",
+	"why does norway have barcodes on their battleships? so when they get back to port, they can scandinavian.",
+	"what's the worst part about being a cross-eyed teacher? they can't control their pupils.",
+	"what do you call a fashionable lawn statue with an excellent sense of rhythmn? a metro-gnome",
+	"someone broke into my house last night and stole my limbo trophy. how low can you go?",
+	"mountains aren't just funny, they are hill areas",
 ];
