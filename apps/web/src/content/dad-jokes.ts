@@ -711,4 +711,12 @@ export const dadJokes: string[] = [
 	"what do you call a fashionable lawn statue with an excellent sense of rhythmn? a metro-gnome",
 	"someone broke into my house last night and stole my limbo trophy. how low can you go?",
 	"mountains aren't just funny, they are hill areas",
+	"i burned 2000 calories today, i left my food in the oven for too long.",
+	"cosmetic surgery used to be such a taboo subject. now you can talk about botox and nobody raises an eyebrow.",
+	"how can you tell a vampire has a cold? they start coffin.",
+	"at the boxing match, the dad got into the popcorn line and the line for hot dogs, but he wanted to stay out of the punchline.",
+	'"hey, dad, did you get a haircut?" "no, i got them all cut."',
+	"why is there always a gate around cemeteries? because people are always dying to get in.",
+	'i asked a frenchman if he played video games. he said "wii"',
+	"my dentist is the best, he even has a little plaque!",
 ];
