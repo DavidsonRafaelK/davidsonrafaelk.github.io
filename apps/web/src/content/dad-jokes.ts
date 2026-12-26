@@ -719,4 +719,10 @@ export const dadJokes: string[] = [
 	"why is there always a gate around cemeteries? because people are always dying to get in.",
 	'i asked a frenchman if he played video games. he said "wii"',
 	"my dentist is the best, he even has a little plaque!",
+	"i boiled a funny bone last night and had a laughing stock",
+	"why can't you use \"beef stew\" as a password? because it's not stroganoff.",
+	"animal fact #25: most bobcats are not named bob.",
+	"what did the piece of bread say to the knife? butter me up.",
+	"why couldn't the lifeguard save the hippie? he was too far out, man.",
+	"they say dodger stadium can hold up to fifty-six thousand people, but that is just a ballpark figure.",
 ];
