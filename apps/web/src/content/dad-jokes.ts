@@ -725,4 +725,10 @@ export const dadJokes: string[] = [
 	"what did the piece of bread say to the knife? butter me up.",
 	"why couldn't the lifeguard save the hippie? he was too far out, man.",
 	"they say dodger stadium can hold up to fifty-six thousand people, but that is just a ballpark figure.",
+	"what do you call a female snake. misssssssss",
+	"why does a moon-rock taste better than an earth-rock? because it's a little meteor.",
+	"i thought my wife was joking when she said she'd leave me if i didn't stop signing \"i'm a believer\"... then i saw her face.",
+	"i’m only familiar with 25 letters in the english language. i don’t know why.",
+	"what do you call two barracuda fish? a pairacuda!",
+	"what did the father tomato say to the baby tomato whilst on a family walk? ketchup.",
 ];
