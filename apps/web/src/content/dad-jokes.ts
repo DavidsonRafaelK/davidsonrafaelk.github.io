@@ -731,4 +731,9 @@ export const dadJokes: string[] = [
 	"i’m only familiar with 25 letters in the english language. i don’t know why.",
 	"what do you call two barracuda fish? a pairacuda!",
 	"what did the father tomato say to the baby tomato whilst on a family walk? ketchup.",
+	"in my career as a lumberjack i cut down exactly 52,487 trees. i know because i kept a log.",
+	"why do bears have hairy coats? fur protection.",
+	"what do you get when you cross a bee and a sheep? a bah-humbug.",
+	"what did one snowman say to the other snow man? do you smell carrot?",
+	'"dad, do you think it\'s going to snow this winter?" "i dont know, its all up in the air"',
 ];
