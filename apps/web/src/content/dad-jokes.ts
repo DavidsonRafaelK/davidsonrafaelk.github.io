@@ -736,4 +736,12 @@ export const dadJokes: string[] = [
 	"what do you get when you cross a bee and a sheep? a bah-humbug.",
 	"what did one snowman say to the other snow man? do you smell carrot?",
 	'"dad, do you think it\'s going to snow this winter?" "i dont know, its all up in the air"',
+	"what did the hat say to the scarf? you can hang around. i'll just go on ahead.",
+	"where do cats write notes? scratch paper!",
+	"why is the new kindle screen textured to look like paper? so you feel write at home.",
+	"when my wife told me to stop impersonating a flamingo, i had to put my foot down.",
+	"no matter how kind you are, german children are kinder.",
+	"what’s the advantage of living in switzerland? well, the flag is a big plus.",
+	"when i left school, i passed every one of my exams with the exception of greek mythology. it always was my achilles elbow",
+	"why did the cookie cry? it was feeling crumby.",
 ];
